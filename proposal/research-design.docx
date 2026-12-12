@@ -1,0 +1,112 @@
+# Research Design
+
+**Study title:** Awareness, Disposal Practices, and Readiness for Digital E-Waste Solutions among University Students in Addis Ababa, Ethiopia
+
+**Document status:** Research design and implementation plan. The procedures below describe planned work; completed activities, actual participant numbers, pilot revisions, and any deviations will be documented separately.
+
+## 1. Research Approach and Design
+
+The study will employ a quantitative, nonexperimental, cross-sectional survey design with descriptive and correlational components. Data will be collected from undergraduate students in Addis Ababa during a single data collection period using a structured questionnaire. Each participant will complete the questionnaire once, and no intervention or experimental manipulation will be introduced.
+
+The descriptive component will assess students' awareness of e-waste hazards, their current disposal practices, and their willingness to use digital e-waste solutions. The correlational component will examine the relationships between perceived usefulness, perceived ease of use, environmental awareness, and behavioral intention to use a digital e-waste solution. This design is consistent with the research proposal and is appropriate for a small-scale student research project. Relationships identified through the survey will be interpreted as associations rather than evidence of causation.
+
+## 2. Research Questions and Objective
+
+The general objective is to assess university students' e-waste awareness and disposal practices in Addis Ababa and evaluate their readiness to adopt digital solutions for e-waste management.
+
+The study will address the following research questions from the proposal:
+
+1. What is the level of awareness and what are the current disposal practices of university students in Addis Ababa regarding e-waste?
+2. What factors influence students' willingness to use digital solutions, such as a mobile app or web platform, for e-waste disposal?
+
+For the second question, the analysis will examine statistical associations between the proposed factors and willingness to use a digital solution.
+
+## 3. Study Population, Sampling, and Sample Size
+
+The target population will be undergraduate students enrolled at universities located in Addis Ababa, Ethiopia. The individual student will be the unit of analysis. Eligibility will require current undergraduate enrollment in Addis Ababa and informed consent to participate. Students who have never disposed of an electronic device will remain eligible and will be able to indicate that they have no previous disposal experience.
+
+Convenience sampling will be used, as specified in the proposal. Eligible students will be approached through accessible campus locations and student communication channels. Recruitment will seek participation across different years of study and fields of study where feasible. The universities or campuses reached and the recruitment channels used will be documented. These efforts will broaden participation but will not make the sample random or representative of all university students in Addis Ababa.
+
+The target will be approximately 100 usable responses, excluding pilot responses. This is a practical target for the scope of the project rather than a sample size established through a formal power calculation. The final report will state the actual number collected, the number excluded with reasons, and the number included in each analysis.
+
+## 4. Study Variables and Operational Definitions
+
+Readiness to adopt a digital e-waste solution will be operationalized as self-reported behavioral intention to use such a solution. It will not be treated as evidence of actual adoption or sustained use.
+
+| Variable | Operational definition | Role in the study |
+| --- | --- | --- |
+| E-waste awareness | Recognition of e-waste, knowledge of its hazards, and awareness of appropriate disposal options | Descriptive outcome for Research Question 1 |
+| Disposal practices | Reported handling of obsolete or unwanted electronic devices, including storage, repair or reuse, donation, sale, disposal with general waste, and use of collection or recycling services | Descriptive outcome for Research Question 1 |
+| Perceived usefulness | The extent to which a student expects a digital solution to help with appropriate and convenient e-waste disposal | Predictor for Research Question 2 |
+| Perceived ease of use | The extent to which a student expects learning and using the proposed digital solution to require little effort | Predictor for Research Question 2 |
+| Environmental awareness | A student's reported awareness of the environmental consequences of improper e-waste disposal | Predictor for Research Question 2 |
+| Behavioral intention | A student's stated willingness and intention to use a digital e-waste solution if available | Outcome for Research Question 2 |
+
+Factual knowledge questions and self-reported environmental awareness items will be scored separately. Knowledge, awareness, and intention will not be combined into a single overall score.
+
+## 5. Data Collection Instrument
+
+Primary data will be collected through a structured questionnaire administered through Google Forms and paper copies. Both versions will use the same questions, response options, and instructions. The questionnaire will retain the three-part structure described in the proposal.
+
+**Part A: Participant characteristics.** This section will collect relevant background information, such as year of study, broad field of study, and electronic-device ownership, without requesting direct personal identifiers.
+
+**Part B: E-waste awareness and disposal practices.** This section will assess recognition of e-waste, knowledge of hazards, awareness of disposal options, and previous handling of obsolete electronics. Appropriate questions will include an option for no previous disposal experience. Three agreement items will also measure self-reported environmental awareness for the readiness analysis. These items will be distinguished from factual knowledge questions in the codebook.
+
+**Part C: Readiness for digital e-waste solutions.** This section will contain nine Likert-scale items: three for perceived usefulness, three for perceived ease of use, and three for behavioral intention. This falls within the proposal's planned range of 8-10 items. Perceived usefulness and perceived ease of use will be informed by the Technology Acceptance Model constructs cited in the proposal (Davis, 1989). Intention items will be formulated for the proposed e-waste context. The instrument documentation will identify the source and adaptation of each item; newly developed items will not be presented as previously validated measures.
+
+The agreement items in Parts B and C will use a five-point scale from 1, strongly disagree, to 5, strongly agree. Before Part C, all respondents will receive the same brief, neutral description of a hypothetical mobile app or web platform that provides e-waste disposal guidance and information about collection options. Responses will therefore reflect expectations about the described solution rather than experience using a tested application.
+
+## 6. Pilot Study and Instrument Quality
+
+Before the main survey, the questionnaire will be piloted with approximately 5-10 students who meet the eligibility criteria. The pilot will assess clarity, question order, completion time, response options, and the consistency of the online and paper versions. Pilot participants will be asked to identify unclear or difficult questions. Their responses will be kept separate from the main dataset, and they will not be recruited again for the main survey.
+
+The group will review the questionnaire against the research questions and operational definitions, then revise unclear wording or unsuitable response options before data collection. The pilot record will document the actual number of participants, issues identified, and changes made. The small pilot will support instrument refinement rather than establish psychometric validity. Internal consistency of the multi-item measures will be assessed using the main survey data, with any weaknesses reported.
+
+## 7. Data Collection and Preparation Procedures
+
+Participants will receive a short study explanation and consent statement before answering the questionnaire. Participation will be voluntary, and students will be instructed to respond only once, using either the online or paper version. The same eligibility and consent process will apply to both modes.
+
+Google Forms responses will be exported for analysis, and paper responses will be entered using the same variable names and coding rules. Paper entries will be checked against the originals. A codebook will describe variable names, response codes, missing values, and scale scoring.
+
+Data screening will identify ineligible records, records without consent, out-of-range values, incomplete responses, and duplicate records supported by clear evidence. Identical answers alone will not be treated as proof of duplication. Corrections and exclusions will be recorded in a cleaning log, and missing values will not be replaced with invented responses. Original data will be preserved separately from the cleaned analysis file.
+
+## 8. Data Analysis Plan
+
+Data will be analyzed using SPSS, with Excel used for data organization and checks where needed. The analysis will follow the two research questions.
+
+**Research Question 1.** Frequencies and percentages will summarize e-waste awareness, reported disposal practices, and participant characteristics. Descriptive percentages will use the number of valid responses to each question as the denominator, and missing-response counts will be reported. Knowledge questions will be reported using the proportion answering each item correctly, with the answer key specified before analysis. For multiple-response disposal questions, the denominator will be stated and percentages may exceed 100% when students select more than one practice. Students reporting no previous disposal experience will be identified separately. Means and standard deviations will summarize suitable composite scales; response distributions will be retained for individual ordinal items.
+
+**Scale construction.** Separate mean scores will be calculated for perceived usefulness, perceived ease of use, environmental awareness, and behavioral intention. A score will be calculated only when all items for that construct have been answered, with higher values representing more of the construct. Any reverse scoring will be specified in the codebook before analysis. Item relationships and Cronbach's alpha will be examined for each multi-item scale. Poorly functioning scales will not be treated as reliable measures without qualification, and any scoring changes will be explained.
+
+**Research Question 2.** Correlation analysis will examine relationships between the predictor scores and behavioral intention. Pearson correlations will be used where the composite scores and relationships support their use; Spearman correlations will be considered where distributions, outliers, or relationship patterns make Pearson correlation unsuitable.
+
+Multiple linear regression will examine the simultaneous associations of the three predictors with behavioral intention:
+
+`BI = beta_0 + beta_1(PU) + beta_2(PEOU) + beta_3(EA) + error`
+
+Here, BI represents behavioral intention, PU represents perceived usefulness, PEOU represents perceived ease of use, and EA represents environmental awareness. The model will use records with complete scores for all four variables, and the number of records used will be reported. Linearity, residual variance, residual distribution, multicollinearity, and influential observations will be checked. If the available data do not support a defensible regression model, that limitation will be reported and the analysis will focus on appropriate descriptive and correlation results.
+
+Results will include coefficients, 95% confidence intervals, p-values, and model fit measures, including R-squared and adjusted R-squared where applicable. A two-sided significance level of 0.05 will be used, while interpretation will also consider effect sizes and uncertainty. Because recruitment uses convenience sampling, inferential results will be treated as exploratory and will not establish population representativeness or causal effects.
+
+## 9. Ethical Considerations and Data Management
+
+Informed consent will be obtained before participation. Students will be told the study's purpose, what participation involves, how their responses will be used, and that declining will carry no penalty. They may skip questions or stop before submitting the questionnaire. Because submissions will be anonymous, individual responses may not be identifiable for withdrawal after submission; this will be explained in the consent statement.
+
+Names, student identification numbers, telephone numbers, and email addresses will not be collected. Google Forms settings will be checked to avoid automatic email collection. Digital records will be stored with restricted access, and paper questionnaires will be kept securely. Raw exports and potentially identifying records will not be committed to a public repository.
+
+The consent statement will explain the intended sharing of anonymized research data. Before any dataset is shared, it will be checked for identifying information and potentially identifying combinations of characteristics. Only an appropriately anonymized dataset consistent with that consent will be included in the project repository. Findings will be reported in aggregate, and any university or instructor requirements for conducting the survey will be followed.
+
+## 10. Limitations and Project Documentation
+
+The main limitations will be convenience sampling, the modest target sample size, self-reported behavior, and the cross-sectional design. Online and paper administration may also introduce differences in participation or response patterns. Intention to use a hypothetical digital solution may differ from actual use when a working solution becomes available. These limitations will guide interpretation and recommendations.
+
+The questionnaire and item sources will be documented in `instruments/`, pilot findings and revisions in `pilot-study/`, the anonymized dataset and codebook in `data/`, analysis procedures and outputs in `analysis/`, and the research report in `report/`. The final methodology will describe what was actually done, including recruitment coverage, pilot revisions, sample size, exclusions, and departures from this plan.
+
+## Reference
+
+Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. *MIS Quarterly, 13*(3), 319-340. https://doi.org/10.2307/249008
+
+## Project Documents Used
+
+- *Research proposal*, particularly the research questions, objectives, and research method on page 3.
+- *Group Project Final*, particularly the research design requirements on page 1, pilot and instrument requirements on page 2, and repository and deliverable requirements on pages 3-5.
