@@ -5,7 +5,7 @@
 
 -Purpose
 
-A small pilot study was conducted before the main data collection to assess question clarity, question order, response options, completion time, and usability of the E-Waste Awareness and Disposal Survey. Consistent with the research design, the pilot supported instrument refinement for the planned quantitative, cross-sectional survey.
+A small pilot study was conducted before the main data collection to assess question clarity, question order, response options, completion time, and usability of the E-Waste Awareness and Disposal Survey. Consistent with the research design, the pilot supported instrument refinement for the planned quantitative cross-sectional survey.
 
 The questionnaire was reviewed against the study's objectives of assessing e-waste awareness and disposal practices and examining perceived usefulness, perceived ease of use, environmental awareness, and behavioral intention to use a digital e-waste solution. Readiness in this study refers to students' stated intention to use such a solution.
 
