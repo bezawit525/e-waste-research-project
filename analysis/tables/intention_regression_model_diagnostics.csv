@@ -1,0 +1,14 @@
+Metric,Value
+Sample size (N),107
+R-squared,0.6405
+Adjusted R-squared,0.6301
+"F-statistic (df1=3, df2=103)",61.18
+Model F p-value,8.573440689181555e-23
+Residual Standard Error / RMSE,0.5387
+Shapiro-Wilk on residuals (W),0.9407
+Shapiro-Wilk on residuals (p),0.0001
+Breusch-Pagan LM statistic,3.163
+Breusch-Pagan p-value,0.3672
+Max VIF,1.757
+Max Cook's Distance,0.1617
+Cases with Cook's D > 4/N (0.0374),"9 (R011, R015, R037, R044, R051, R061, R066, R076, R084)"

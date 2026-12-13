@@ -1,0 +1,264 @@
+{
+  "N": 107,
+  "correlations": [
+    {
+      "Variable_1": "PU_Mean",
+      "Variable_2": "PEOU_Mean",
+      "Pearson_r": 0.4876,
+      "Pearson_95CI": "[0.328, 0.620]",
+      "Pearson_p": 1.0007245172578367e-07,
+      "Spearman_rho": 0.5411,
+      "Spearman_95CI": "[0.391, 0.663]",
+      "Spearman_p": 1.7797806748863953e-09
+    },
+    {
+      "Variable_1": "PU_Mean",
+      "Variable_2": "EA_Mean",
+      "Pearson_r": 0.6195,
+      "Pearson_95CI": "[0.487, 0.724]",
+      "Pearson_p": 1.1313929688149226e-12,
+      "Spearman_rho": 0.6473,
+      "Spearman_95CI": "[0.522, 0.746]",
+      "Spearman_p": 4.912142951622025e-14
+    },
+    {
+      "Variable_1": "PU_Mean",
+      "Variable_2": "BI_Mean",
+      "Pearson_r": 0.7642,
+      "Pearson_95CI": "[0.672, 0.833]",
+      "Pearson_p": 1.020412933478983e-21,
+      "Spearman_rho": 0.7558,
+      "Spearman_95CI": "[0.661, 0.827]",
+      "Spearman_p": 5.007799913715137e-21
+    },
+    {
+      "Variable_1": "PEOU_Mean",
+      "Variable_2": "EA_Mean",
+      "Pearson_r": 0.48,
+      "Pearson_95CI": "[0.319, 0.614]",
+      "Pearson_p": 1.6785456506836713e-07,
+      "Spearman_rho": 0.4428,
+      "Spearman_95CI": "[0.276, 0.584]",
+      "Spearman_p": 1.792573552125834e-06
+    },
+    {
+      "Variable_1": "PEOU_Mean",
+      "Variable_2": "BI_Mean",
+      "Pearson_r": 0.5075,
+      "Pearson_95CI": "[0.352, 0.636]",
+      "Pearson_p": 2.4171359158401362e-08,
+      "Spearman_rho": 0.5371,
+      "Spearman_95CI": "[0.387, 0.660]",
+      "Spearman_p": 2.4594194334857572e-09
+    },
+    {
+      "Variable_1": "EA_Mean",
+      "Variable_2": "BI_Mean",
+      "Pearson_r": 0.642,
+      "Pearson_95CI": "[0.515, 0.741]",
+      "Pearson_p": 9.20819964400545e-14,
+      "Spearman_rho": 0.6445,
+      "Spearman_95CI": "[0.518, 0.743]",
+      "Spearman_p": 6.842530014938369e-14
+    }
+  ],
+  "regression": {
+    "r2": 0.6405,
+    "adj_r2": 0.6301,
+    "f_stat": 61.18,
+    "f_p": 8.573440689181555e-23,
+    "rmse": 0.5387,
+    "coefficients": [
+      {
+        "Term": "const",
+        "B": 0.1872,
+        "SE": 0.2961,
+        "CI_95_Low": -0.3999,
+        "CI_95_High": 0.7743,
+        "Beta_Std": NaN,
+        "t": 0.632,
+        "p": 0.5285705999908998,
+        "HC3_SE": 0.2543,
+        "HC3_p": 0.463261889927011,
+        "VIF": NaN,
+        "Tolerance": NaN
+      },
+      {
+        "Term": "PU_Mean",
+        "B": 0.5321,
+        "SE": 0.0748,
+        "CI_95_Low": 0.3838,
+        "CI_95_High": 0.6803,
+        "Beta_Std": 0.5573,
+        "t": 7.117,
+        "p": 1.5212970037710443e-10,
+        "HC3_SE": 0.099,
+        "HC3_p": 4.775698633394236e-07,
+        "VIF": 1.757,
+        "Tolerance": 0.569
+      },
+      {
+        "Term": "PEOU_Mean",
+        "B": 0.1407,
+        "SE": 0.0813,
+        "CI_95_Low": -0.0205,
+        "CI_95_High": 0.3019,
+        "Beta_Std": 0.1213,
+        "t": 1.731,
+        "p": 0.08642346642714349,
+        "HC3_SE": 0.0833,
+        "HC3_p": 0.09416752573482605,
+        "VIF": 1.407,
+        "Tolerance": 0.711
+      },
+      {
+        "Term": "EA_Mean",
+        "B": 0.2723,
+        "SE": 0.0889,
+        "CI_95_Low": 0.0959,
+        "CI_95_High": 0.4487,
+        "Beta_Std": 0.2385,
+        "t": 3.061,
+        "p": 0.0028130427059587836,
+        "HC3_SE": 0.0852,
+        "HC3_p": 0.0018550976661000605,
+        "VIF": 1.74,
+        "Tolerance": 0.575
+      }
+    ],
+    "shapiro_resid_w": 0.9407,
+    "shapiro_resid_p": 0.0001,
+    "breusch_pagan_lm": 3.163,
+    "breusch_pagan_p": 0.3672,
+    "max_cooks_d": 0.1617,
+    "high_cook_ids": [
+      "R011",
+      "R015",
+      "R037",
+      "R044",
+      "R051",
+      "R061",
+      "R066",
+      "R076",
+      "R084"
+    ]
+  },
+  "sensitivity": [
+    {
+      "Model": "Full sample (N = 107)",
+      "n": 107,
+      "R2": 0.6405,
+      "Adj_R2": 0.6301,
+      "B_PU": 0.5321,
+      "p_PU": 0.0,
+      "B_PEOU": 0.1407,
+      "p_PEOU": 0.086423,
+      "B_EA": 0.2723,
+      "p_EA": 0.002813
+    },
+    {
+      "Model": "Excl. Cook's D > 4/N (n = 98)",
+      "n": 98,
+      "R2": 0.7853,
+      "Adj_R2": 0.7785,
+      "B_PU": 0.5595,
+      "p_PU": 0.0,
+      "B_PEOU": 0.1495,
+      "p_PEOU": 0.019976,
+      "B_EA": 0.3125,
+      "p_EA": 1.7e-05
+    },
+    {
+      "Model": "Excl. Likert straight-liners (n = 98)",
+      "n": 98,
+      "R2": 0.605,
+      "Adj_R2": 0.5924,
+      "B_PU": 0.5308,
+      "p_PU": 0.0,
+      "B_PEOU": 0.1358,
+      "p_PEOU": 0.121047,
+      "B_EA": 0.2676,
+      "p_EA": 0.0056
+    }
+  ],
+  "subgroup_comparisons": [
+    {
+      "Comparison": "Field: Computing vs Non-Computing",
+      "Outcome": "Ewaste_True_Count",
+      "Group1": "Computing (n=60)",
+      "Mean1_SD": "3.50 (1.96)",
+      "Group2": "Non-Computing (n=47)",
+      "Mean2_SD": "2.79 (1.96)",
+      "MannWhitney_U": 1715.5,
+      "MannWhitney_p": 0.0441,
+      "Welch_t": 1.869,
+      "Welch_p": 0.0646,
+      "Holm_Adjusted_p": 0.1763
+    },
+    {
+      "Comparison": "Field: Computing vs Non-Computing",
+      "Outcome": "BI_Mean",
+      "Group1": "Computing (n=60)",
+      "Mean1_SD": "3.64 (0.87)",
+      "Group2": "Non-Computing (n=47)",
+      "Mean2_SD": "3.55 (0.95)",
+      "MannWhitney_U": 1502.0,
+      "MannWhitney_p": 0.5559,
+      "Welch_t": 0.497,
+      "Welch_p": 0.6206,
+      "Holm_Adjusted_p": 1.0
+    },
+    {
+      "Comparison": "Gender: Male vs Female (excl. n=3 Prefer not to say)",
+      "Outcome": "Ewaste_True_Count",
+      "Group1": "Male (n=71)",
+      "Mean1_SD": "3.30 (1.90)",
+      "Group2": "Female (n=33)",
+      "Mean2_SD": "2.94 (2.12)",
+      "MannWhitney_U": 1281.0,
+      "MannWhitney_p": 0.4243,
+      "Welch_t": 0.824,
+      "Welch_p": 0.4135,
+      "Holm_Adjusted_p": 1.0
+    },
+    {
+      "Comparison": "Gender: Male vs Female (excl. n=3 Prefer not to say)",
+      "Outcome": "BI_Mean",
+      "Group1": "Male (n=71)",
+      "Mean1_SD": "3.56 (0.95)",
+      "Group2": "Female (n=33)",
+      "Mean2_SD": "3.74 (0.75)",
+      "MannWhitney_U": 1072.0,
+      "MannWhitney_p": 0.4781,
+      "Welch_t": -1.038,
+      "Welch_p": 0.3027,
+      "Holm_Adjusted_p": 1.0
+    },
+    {
+      "Comparison": "Prior Term Familiarity: Heard Yes vs No",
+      "Outcome": "Ewaste_True_Count",
+      "Group1": "Yes (n=60)",
+      "Mean1_SD": "3.87 (1.50)",
+      "Group2": "No (n=47)",
+      "Mean2_SD": "2.32 (2.19)",
+      "MannWhitney_U": 1962.5,
+      "MannWhitney_p": 0.0003,
+      "Welch_t": 4.145,
+      "Welch_p": 0.0001,
+      "Holm_Adjusted_p": 0.0016
+    },
+    {
+      "Comparison": "Prior Term Familiarity: Heard Yes vs No",
+      "Outcome": "BI_Mean",
+      "Group1": "Yes (n=60)",
+      "Mean1_SD": "3.77 (0.84)",
+      "Group2": "No (n=47)",
+      "Mean2_SD": "3.38 (0.95)",
+      "MannWhitney_U": 1827.5,
+      "MannWhitney_p": 0.0073,
+      "Welch_t": 2.239,
+      "Welch_p": 0.0276,
+      "Holm_Adjusted_p": 0.0364
+    }
+  ]
+}

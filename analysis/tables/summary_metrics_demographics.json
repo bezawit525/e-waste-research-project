@@ -1,0 +1,154 @@
+{
+  "N": 107,
+  "gender": [
+    {
+      "Category": "Male",
+      "n": 71,
+      "Percent": 66.4
+    },
+    {
+      "Category": "Female",
+      "n": 33,
+      "Percent": 30.8
+    },
+    {
+      "Category": "Prefer not to say",
+      "n": 3,
+      "Percent": 2.8
+    }
+  ],
+  "year_of_study": [
+    {
+      "Category": "1st",
+      "n": 4,
+      "Percent": 3.7
+    },
+    {
+      "Category": "2nd",
+      "n": 20,
+      "Percent": 18.7
+    },
+    {
+      "Category": "3rd",
+      "n": 61,
+      "Percent": 57.0
+    },
+    {
+      "Category": "4th",
+      "n": 19,
+      "Percent": 17.8
+    },
+    {
+      "Category": "5th or higher",
+      "n": 3,
+      "Percent": 2.8
+    }
+  ],
+  "field_of_study": [
+    {
+      "Category": "Computing and information",
+      "n": 60,
+      "Percent": 56.1
+    },
+    {
+      "Category": "Natural science",
+      "n": 15,
+      "Percent": 14.0
+    },
+    {
+      "Category": "Social science and business",
+      "n": 11,
+      "Percent": 10.3
+    },
+    {
+      "Category": "Engineering",
+      "n": 10,
+      "Percent": 9.3
+    },
+    {
+      "Category": "Other",
+      "n": 6,
+      "Percent": 5.6
+    },
+    {
+      "Category": "Health",
+      "n": 5,
+      "Percent": 4.7
+    }
+  ],
+  "field_group": [
+    {
+      "Category": "Computing & Information",
+      "n": 60,
+      "Percent": 56.1
+    },
+    {
+      "Category": "Non-Computing",
+      "n": 47,
+      "Percent": 43.9
+    }
+  ],
+  "institution_group": [
+    {
+      "Category": "Addis Ababa University (AAU)",
+      "n": 97,
+      "Percent": 90.7
+    },
+    {
+      "Category": "Other Addis Ababa Institution",
+      "n": 7,
+      "Percent": 6.5
+    },
+    {
+      "Category": "Unspecified Addis Ababa Institution",
+      "n": 3,
+      "Percent": 2.8
+    }
+  ],
+  "phone_replacement": [
+    {
+      "Category": "Less than 1 year",
+      "n": 4,
+      "Percent": 3.7
+    },
+    {
+      "Category": "1 to under 3 years",
+      "n": 35,
+      "Percent": 32.7
+    },
+    {
+      "Category": "3 to under 5 years",
+      "n": 35,
+      "Percent": 32.7
+    },
+    {
+      "Category": "5 years or more",
+      "n": 33,
+      "Percent": 30.8
+    }
+  ],
+  "unused_devices_kept": [
+    {
+      "Category": "0",
+      "n": 14,
+      "Percent": 13.1
+    },
+    {
+      "Category": "1\u20132",
+      "n": 52,
+      "Percent": 48.6
+    },
+    {
+      "Category": "3\u20135",
+      "n": 22,
+      "Percent": 20.6
+    },
+    {
+      "Category": "More than 5",
+      "n": 19,
+      "Percent": 17.8
+    }
+  ],
+  "keeping_at_least_1_n": 93,
+  "keeping_at_least_1_pct": 86.9
+}

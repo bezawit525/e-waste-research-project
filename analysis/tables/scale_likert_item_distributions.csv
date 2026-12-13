@@ -1,0 +1,12 @@
+Construct,Item,Statement,Strongly_Disagree_1,Disagree_2,Neutral_3,Agree_4,Strongly_Agree_5,Pct_Agree_4_5,Pct_Disagree_1_2,Mean,SD,Median
+Environmental Awareness (EA),EA1,Wrong disposal is a serious environmental problem in Ethiopia,5,15,28,33,26,55.1,18.7,3.56,1.14,4.0
+Environmental Awareness (EA),EA2,Recycling electronics helps recover valuable materials,0,5,25,37,40,72.0,4.7,4.05,0.89,4.0
+Environmental Awareness (EA),EA3,I share responsibility for how my old devices are disposed of,10,14,34,34,15,45.8,22.4,3.28,1.15,3.0
+Perceived Usefulness (PU),PU1,Platform would help me dispose of old devices properly,8,8,26,43,22,60.7,15.0,3.59,1.12,4.0
+Perceived Usefulness (PU),PU2,Platform would save me time finding a collection service,6,11,29,37,24,57.0,15.9,3.58,1.12,4.0
+Perceived Usefulness (PU),PU3,I would find the platform useful,7,7,31,42,20,57.9,13.1,3.57,1.07,4.0
+Perceived Ease of Use (PEOU),PEOU1,Learning to use the platform would be easy for me,3,9,28,35,32,62.6,11.2,3.79,1.06,4.0
+Perceived Ease of Use (PEOU),PEOU2,Steps for handing in a device would be clear,4,6,27,47,23,65.4,9.3,3.74,0.98,4.0
+Perceived Ease of Use (PEOU),PEOU3,I could use the platform without help from others,0,15,31,40,21,57.0,14.0,3.63,0.96,4.0
+Behavioral Intention (BI),BI1,I would intend to use the platform when available,4,10,33,41,19,56.1,13.1,3.57,1.01,4.0
+Behavioral Intention (BI),BI2,I would recommend the platform to other students,2,12,30,42,21,58.9,13.1,3.64,0.98,4.0

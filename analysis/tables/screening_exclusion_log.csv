@@ -1,0 +1,4 @@
+CSV_Line,Submission_Number,Screening_Criterion,Raw_Institution,Action,Reason
+8,7,Consent and Eligibility,,Excluded,Answered 'No' to eligibility/consent; remaining fields blank.
+43,42,Addis Ababa Geographic Scope,Bahir dar university,Excluded,Reported enrollment at Bahir Dar University (outside Addis Ababa).
+49,48,Addis Ababa Geographic Scope,Bahir dar university,Excluded,Reported enrollment at Bahir Dar University (outside Addis Ababa).

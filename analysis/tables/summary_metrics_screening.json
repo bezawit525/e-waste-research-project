@@ -1,0 +1,34 @@
+{
+  "raw_n": 110,
+  "excluded_n": 3,
+  "valid_n": 107,
+  "columns_n": 41,
+  "missing_cells": 0,
+  "exact_duplicates": 0,
+  "straight_liners_n": 9,
+  "straight_liner_ids": [
+    "R001",
+    "R002",
+    "R005",
+    "R014",
+    "R029",
+    "R030",
+    "R040",
+    "R060",
+    "R086"
+  ],
+  "not_sure_plus_item_ids": [
+    "R007",
+    "R058",
+    "R080"
+  ],
+  "kept0_with_reason_ids": [
+    "R005",
+    "R023",
+    "R030",
+    "R032",
+    "R061",
+    "R076"
+  ],
+  "never_had_old_device_n": 7
+}

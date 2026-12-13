@@ -1,0 +1,12 @@
+Check,Result,Notes
+Raw submissions collected,110,"Anonymous Google Forms export (no names, emails, or timestamps)"
+Excluded: No consent or ineligible,1,Raw CSV line 8 (submission 7)
+Excluded: Outside Addis Ababa,2,Raw CSV lines 43 and 49 (Bahir Dar University)
+Valid retained sample (N),107,Sequential IDs R001–R107
+Missing values across all 41 columns,0,All 107 valid records complete
+Out-of-range Likert values (outside 1–5),0,Verified across all 11 Likert items
+Exact duplicate submissions (26 raw items),0,No exact duplicates found
+Straight-line Likert records (all 11 identical),9,"Retained per research design; IDs: R001, R002, R005, R014, R029, R030, R040, R060, R086"
+Selected 'Not sure' + >=1 true e-waste item,3,"IDs: R007, R058, R080"
+Reported 0 kept devices but gave storage reason,6,"Q14 was required in Google Form; IDs: R005, R023, R030, R032, R061, R076"
+Reported 'I have never had an old device',7,Identified separately in Research Question 1 disposal analysis (n = 100 with prior devices)

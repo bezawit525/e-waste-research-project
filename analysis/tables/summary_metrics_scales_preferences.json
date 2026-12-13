@@ -1,0 +1,159 @@
+{
+  "N": 107,
+  "reliability": [
+    {
+      "Construct": "Environmental Awareness (EA)",
+      "Items": 3,
+      "Cronbach_Alpha": 0.588,
+      "Mean_Inter_Item_r": 0.327,
+      "Spearman_Brown_2Item": NaN
+    },
+    {
+      "Construct": "Perceived Usefulness (PU)",
+      "Items": 3,
+      "Cronbach_Alpha": 0.817,
+      "Mean_Inter_Item_r": 0.599,
+      "Spearman_Brown_2Item": NaN
+    },
+    {
+      "Construct": "Perceived Ease of Use (PEOU)",
+      "Items": 3,
+      "Cronbach_Alpha": 0.675,
+      "Mean_Inter_Item_r": 0.409,
+      "Spearman_Brown_2Item": NaN
+    },
+    {
+      "Construct": "Behavioral Intention (BI)",
+      "Items": 2,
+      "Cronbach_Alpha": 0.778,
+      "Mean_Inter_Item_r": 0.637,
+      "Spearman_Brown_2Item": 0.779
+    }
+  ],
+  "composites": [
+    {
+      "Composite_Score": "EA_Mean",
+      "Construct": "Environmental Awareness (EA)",
+      "N": 107,
+      "Mean": 3.629,
+      "SD": 0.791,
+      "Median": 3.667,
+      "IQR": 1.333,
+      "Min": 1.67,
+      "Max": 5.0,
+      "Skewness": -0.231,
+      "Kurtosis_Excess": -0.633,
+      "Shapiro_W": 0.9661,
+      "Shapiro_p": 0.0079
+    },
+    {
+      "Composite_Score": "PU_Mean",
+      "Construct": "Perceived Usefulness (PU)",
+      "N": 107,
+      "Mean": 3.579,
+      "SD": 0.945,
+      "Median": 3.667,
+      "IQR": 1.333,
+      "Min": 1.0,
+      "Max": 5.0,
+      "Skewness": -0.619,
+      "Kurtosis_Excess": 0.183,
+      "Shapiro_W": 0.9472,
+      "Shapiro_p": 0.0003
+    },
+    {
+      "Composite_Score": "PEOU_Mean",
+      "Construct": "Perceived Ease of Use (PEOU)",
+      "N": 107,
+      "Mean": 3.717,
+      "SD": 0.778,
+      "Median": 3.667,
+      "IQR": 1.167,
+      "Min": 1.33,
+      "Max": 5.0,
+      "Skewness": -0.37,
+      "Kurtosis_Excess": 0.299,
+      "Shapiro_W": 0.9583,
+      "Shapiro_p": 0.002
+    },
+    {
+      "Composite_Score": "BI_Mean",
+      "Construct": "Behavioral Intention (BI)",
+      "N": 107,
+      "Mean": 3.603,
+      "SD": 0.903,
+      "Median": 4.0,
+      "IQR": 1.0,
+      "Min": 1.0,
+      "Max": 5.0,
+      "Skewness": -0.422,
+      "Kurtosis_Excess": -0.036,
+      "Shapiro_W": 0.9323,
+      "Shapiro_p": 0.0
+    }
+  ],
+  "top_motivators": [
+    {
+      "Top_Motivator": "Guaranteed personal data deletion",
+      "n": 31,
+      "Percent": 29.0
+    },
+    {
+      "Top_Motivator": "Free pickup",
+      "n": 23,
+      "Percent": 21.5
+    },
+    {
+      "Top_Motivator": "Drop-off point on campus",
+      "n": 22,
+      "Percent": 20.6
+    },
+    {
+      "Top_Motivator": "Knowing it will be recycled safely",
+      "n": 17,
+      "Percent": 15.9
+    },
+    {
+      "Top_Motivator": "I would not use it",
+      "n": 6,
+      "Percent": 5.6
+    },
+    {
+      "Top_Motivator": "Other",
+      "n": 5,
+      "Percent": 4.7
+    },
+    {
+      "Top_Motivator": "Cash",
+      "n": 2,
+      "Percent": 1.9
+    },
+    {
+      "Top_Motivator": "Nearby drop-off point",
+      "n": 1,
+      "Percent": 0.9
+    }
+  ],
+  "platform_preference": [
+    {
+      "Platform_Preference": "Mobile app",
+      "n": 43,
+      "Percent": 40.2
+    },
+    {
+      "Platform_Preference": "Either",
+      "n": 34,
+      "Percent": 31.8
+    },
+    {
+      "Platform_Preference": "Website",
+      "n": 25,
+      "Percent": 23.4
+    },
+    {
+      "Platform_Preference": "Neither",
+      "n": 5,
+      "Percent": 4.7
+    }
+  ]
+}

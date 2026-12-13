@@ -1,0 +1,8 @@
+Item,Role,Selected_n,Selected_Pct
+Battery,True e-waste item,73,68.2
+Charger or cable,True e-waste item,71,66.4
+Mobile phone,True e-waste item,69,64.5
+Earphones,True e-waste item,65,60.7
+Laptop,True e-waste item,63,58.9
+Plastic bottle (distractor),Incorrect distractor,16,15.0
+Not sure,Uncertainty option,21,19.6

@@ -1,0 +1,123 @@
+{
+  "N": 107,
+  "heard_ewaste_yes_n": 60,
+  "heard_ewaste_yes_pct": 56.1,
+  "know_health_yes_pct": 76.6,
+  "know_pollution_yes_pct": 73.8,
+  "know_recycling_place_yes_n": 14,
+  "know_recycling_place_yes_pct": 13.1,
+  "ewaste_true_count_mean": 3.19,
+  "ewaste_true_count_sd": 1.98,
+  "ewaste_exact_correct_n": 41,
+  "ewaste_exact_correct_pct": 38.3,
+  "plastic_bottle_distractor_n": 16,
+  "plastic_bottle_distractor_pct": 15.0,
+  "prior_device_owners_n": 100,
+  "never_had_old_device_n": 7,
+  "disposal_top": [
+    {
+      "Disposal_Action": "Kept it",
+      "n": 39,
+      "Pct_All_107": 36.4,
+      "Pct_Prior_Owners_100": 39.0
+    },
+    {
+      "Disposal_Action": "Gave it away",
+      "n": 26,
+      "Pct_All_107": 24.3,
+      "Pct_Prior_Owners_100": 26.0
+    },
+    {
+      "Disposal_Action": "Sold it",
+      "n": 15,
+      "Pct_All_107": 14.0,
+      "Pct_Prior_Owners_100": 15.0
+    },
+    {
+      "Disposal_Action": "I have never had an old device",
+      "n": 7,
+      "Pct_All_107": 6.5,
+      "Pct_Prior_Owners_100": NaN
+    },
+    {
+      "Disposal_Action": "Put it in household rubbish",
+      "n": 6,
+      "Pct_All_107": 5.6,
+      "Pct_Prior_Owners_100": 6.0
+    },
+    {
+      "Disposal_Action": "Gave it to a repairer or informal collector",
+      "n": 5,
+      "Pct_All_107": 4.7,
+      "Pct_Prior_Owners_100": 5.0
+    },
+    {
+      "Disposal_Action": "Other",
+      "n": 4,
+      "Pct_All_107": 3.7,
+      "Pct_Prior_Owners_100": 4.0
+    },
+    {
+      "Disposal_Action": "Took it to a recycling point",
+      "n": 3,
+      "Pct_All_107": 2.8,
+      "Pct_Prior_Owners_100": 3.0
+    },
+    {
+      "Disposal_Action": "Traded it in",
+      "n": 2,
+      "Pct_All_107": 1.9,
+      "Pct_Prior_Owners_100": 2.0
+    }
+  ],
+  "storage_reasons": [
+    {
+      "Storage_Reason": "Backup use",
+      "n": 42,
+      "Pct_All_107": 39.3,
+      "Pct_Keepers_87": 47.7
+    },
+    {
+      "Storage_Reason": "Don't know where to take them",
+      "n": 24,
+      "Pct_All_107": 22.4,
+      "Pct_Keepers_87": 27.3
+    },
+    {
+      "Storage_Reason": "Hope to sell them",
+      "n": 24,
+      "Pct_All_107": 22.4,
+      "Pct_Keepers_87": 27.3
+    },
+    {
+      "Storage_Reason": "No convenient collection point",
+      "n": 21,
+      "Pct_All_107": 19.6,
+      "Pct_Keepers_87": 23.9
+    },
+    {
+      "Storage_Reason": "I don't keep old devices",
+      "n": 20,
+      "Pct_All_107": 18.7,
+      "Pct_Keepers_87": NaN
+    },
+    {
+      "Storage_Reason": "Worried about personal data",
+      "n": 17,
+      "Pct_All_107": 15.9,
+      "Pct_Keepers_87": 19.3
+    },
+    {
+      "Storage_Reason": "Sentimental value",
+      "n": 14,
+      "Pct_All_107": 13.1,
+      "Pct_Keepers_87": 15.9
+    },
+    {
+      "Storage_Reason": "Other",
+      "n": 4,
+      "Pct_All_107": 3.7,
+      "Pct_Keepers_87": 4.5
+    }
+  ]
+}
