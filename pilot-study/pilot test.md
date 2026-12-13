@@ -5,7 +5,7 @@
 
 # Purpose
 
-A small pilot study was conducted before the main data collection to assess question clarity, question order, response options, completion time, and usability of the E-Waste Awareness and Disposal Survey. Consistent with the research design, the pilot supported instrument refinement for the planned quantitative cross-sectional survey.
+A small pilot study was conducted before the main data collection to assess question clarity question order, response options, completion time, and usability of the E-Waste Awareness and Disposal Survey. Consistent with the research design, the pilot supported instrument refinement for the planned quantitative cross-sectional survey.
 
 The questionnaire was reviewed against the study's objectives of assessing e-waste awareness and disposal practices and examining perceived usefulness, perceived ease of use, environmental awareness, and behavioral intention to use a digital e-waste solution. Readiness in this study refers to students' stated intention to use such a solution.
 
@@ -29,4 +29,4 @@ The organization and privacy changes responded to participant feedback. The cons
 
 The pilot identified improvements needed in questionnaire organization and reinforced the importance of respondent privacy. Participant feedback and the team's review informed the revisions described above. The small pilot served the instrument-refinement purpose specified in the research design; assessment of scale reliability belongs to the main-study analysis.
 
-The documented pilot covered the Google Forms draft. The source pilot report describes a revised questionnaire with six sections and two behavioral-intention items, while the research design specifies three content parts and three behavioral-intention items. Agreement between the final questionnaire and the research design, together with consistency between online and paper versions, therefore requires separate verification. These checks are not documented as completed in this pilot report.
+The documented pilot covered the Google Forms draft. The source pilot report describes a revised questionnaire with six sections and two behavioral-intention items, while the research design specifies three content parts and three behavioral-intention items. Agreement between the final questionnaire and the research design, together with consistency between online and paper versions therefore requires separate verification. These checks are not documented as completed in this pilot report.
